@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1e3a8a;
+  --color-primary-dark: #1e3a8a; /* Keeping simple for now, can adjust */
+  --color-accent-teal: #0d9488;
+  --color-accent-crimson: #e11d48;
+  --color-canvas-white: #f8fafc;
+  
+  --font-sans: "Inter", "system-ui", "sans-serif";
+  --font-heading: "Outfit", "system-ui", "sans-serif";
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-canvas-white);
+    color: #0f172a;
+    font-family: var(--font-sans);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
