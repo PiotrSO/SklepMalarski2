@@ -1,0 +1,56 @@
+node_modules/
+dist/
+build/
+.turbo/
+.cache/
+.vite/
+/.pnp
+/.pnp.js
+coverage/
+coverage-final.json
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+package-lock.json
+.env
+.env.local
+.env.*.local
+.idea/
+.vscode/
+/.history/
+*.log
+/*.tgz
+/.DS_Store
+
+# TypeScript
+*.tsbuildinfo
+
+# Optional: local macOS files
+.AppleDouble
+._*
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
